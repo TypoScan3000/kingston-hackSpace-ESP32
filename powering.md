@@ -1,6 +1,6 @@
 # Powering the ESP32-S3
 
-The ESP32-S3 requires 3.3V power supply, however you can power as follows:
+The ESP32-S3 requires a 3.3V power supply, however you can power as follows:
 
 **USB cable***
 - You can connect with a USB cable (just plug into the jack) and the Feather will regulate the 5V USB down to 3.3V. 
@@ -25,11 +25,11 @@ CHG LED:
     
   - LED off: Charging is complete, the LED will turn off.
   
-  - LED blink: If there's no battery plugged in, the CHD LED may blink rapidly - this is expected!
+  - LED blink: If there's no battery plugged in, the CHG LED may blink rapidly - this is expected!
 
 You can add a battery monitor (MAX17048 module), read more [here](https://learn.adafruit.com/adafruit-esp32-s3-feather/pinouts)
 
-**DONT use alkaline!**
+**DON'T use alkaline!**
 
 Do not use alkaline or NiMH batteries and connect to the battery port - this will destroy the LiPoly charger
 

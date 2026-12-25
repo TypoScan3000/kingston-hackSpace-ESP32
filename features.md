@@ -6,7 +6,7 @@ Its USB-C port can act like a keyboard, mouse, or disk drive, with no external U
 
 ### WIFI and BLE
 
-- BLE it’s a version of Bluetooth designed to use very little power.
+- BLE is a version of Bluetooth designed to use very little power.
 
 - ADC1 pins are safer for reliable analog readings when Wi-Fi or BLE is active.
   
@@ -66,7 +66,7 @@ All digital pins can perform PWM, and any digital pin can be used for inputs or 
 
 ## COMMUNICATION PROTOCOLS
 
-The ESP32-S3 offer several communication protocols, which can be used in parallel, allowing you to connect a variety of devices and expand your project possibilities.
+The ESP32-S3 offers several communication protocols, which can be used in parallel, allowing you to connect a variety of devices and expand your project possibilities.
 
 ### SPI (high-speed) pins:
 

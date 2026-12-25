@@ -7,7 +7,7 @@ The ESP32 allows for access to Wi-Fi networks. Most Wi-Fi networks require just 
 ## Instructions for connecting to enterprise Wi-Fi.
 
 ### STEP 1
-In the Arduino IDE, download the esp32 board package by espressive (see [intructions here]()). If using the V2 feather board, Make sure you use **'Adafruit ESP32 Feather'** as board. If you're using the ESP32-S3 feather board, use **'Adafruit feather ESP32-S3 no PSRAM'**. Select the Serial port that corresponds to the USB device.
+In the Arduino IDE, download the esp32 board package by Espressif (see [instructions here]()). If using the V2 feather board, Make sure you use **'Adafruit ESP32 Feather'** as board. If you're using the ESP32-S3 feather board, use **'Adafruit feather ESP32-S3 no PSRAM'**. Select the Serial port that corresponds to the USB device.
 
 ### STEP 2
 If you're using enterprise Wi-Fi for the first time, download the **esp32wifiEnterprise** custom library:

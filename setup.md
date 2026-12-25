@@ -1,6 +1,6 @@
 # Set-Up your ESP32-S3
 
-**WINDOWS WARNINIG:** The ESP32-S2/S3 bootloader does not have USB serial support for Windows 7 or 8. Please update to version 10 which is supported by espressif. Read more [here](https://learn.adafruit.com/adafruit-esp32-s3-feather/overview-2)
+**WINDOWS WARNING:** The ESP32-S2/S3 bootloader does not have USB serial support for Windows 7 or 8. Please update to version 10 which is supported by espressif. Read more [here](https://learn.adafruit.com/adafruit-esp32-s3-feather/overview-2)
 
 **ARDUINO IDE:** Arduino IDE version 1.8 or higher.
 

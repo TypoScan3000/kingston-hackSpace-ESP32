@@ -3,7 +3,7 @@
 
 ### WHAT IS THE ESP32?
 
-The ESP32 is a powerful, low-cost microcontroller made by Espressif Systems. What characterizes it its that it comes with Wi-Fi, Bluetooth (Classic + BLE), a generous set of GPIO pins, and a rich set of peripherals. Think of it as a capable, connected microcontroller that sits in a sweet spot between simple boards like the Arduino and a Raspberry Pi.
+The ESP32 is a powerful, low-cost microcontroller made by Espressif Systems. What characterizes it is that it comes with Wi-Fi, Bluetooth (Classic + BLE), a generous set of GPIO pins, and a rich set of peripherals. Think of it as a capable, connected microcontroller that sits in a sweet spot between simple boards like the Arduino and a Raspberry Pi.
 
 ----
 
@@ -11,7 +11,7 @@ The ESP32 is a powerful, low-cost microcontroller made by Espressif Systems. Wha
 
 Choosing the right board for your project matters. 
 
-USE A ESP32 IF:
+USE AN ESP32 IF:
 
 - You need Wi-Fi or Bluetooth (sending data to a server, phone, or cloud)
 
